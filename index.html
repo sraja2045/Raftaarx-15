@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RaftaarX Logistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#booking" aria-label="RaftaarX home">
+          <span class="brand-mark">RX</span>
+          <span>
+            <strong>RaftaarX</strong>
+            <small>city logistics</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a class="active" href="#booking">Book</a>
+          <a href="#fleet">Fleet</a>
+          <a href="#tracking">Track</a>
+          <a href="#business">Business</a>
+        </nav>
+
+        <div class="support-box">
+          <span class="support-kicker">Live ops</span>
+          <strong>24 min avg pickup</strong>
+          <p>Local delivery, mini trucks, and business dispatch in one place.</p>
+        </div>
+      </aside>
+
+      <main>
+        <section class="hero" id="booking">
+          <div class="hero-copy">
+            <p class="eyebrow">Instant city deliveries</p>
+            <h1>Book bikes, vans, and mini trucks for same-day logistics.</h1>
+            <p>
+              A Porter and Shadowfax inspired booking experience for parcels,
+              store dispatch, shifting goods, and business delivery runs.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-action" href="#quote">Get fare</a>
+              <a class="secondary-action" href="#tracking">Track order</a>
+            </div>
+          </div>
+
+          <div class="booking-panel" id="quote" aria-label="Delivery quote calculator">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Quick quote</p>
+                <h2>Book a delivery</h2>
+              </div>
+              <span class="status-pill">Available now</span>
+            </div>
+
+            <form id="quoteForm">
+              <label>
+                Pickup
+                <input id="pickup" type="text" value="Karol Bagh" required />
+              </label>
+              <label>
+                Drop
+                <input id="drop" type="text" value="Gurugram Sector 29" required />
+              </label>
+              <div class="field-grid">
+                <label>
+                  Vehicle
+                  <select id="vehicle">
+                    <option value="bike">Bike parcel</option>
+                    <option value="scooter">Scooter courier</option>
+                    <option value="mini">Mini truck</option>
+                    <option value="tempo">Tempo</option>
+                  </select>
+                </label>
+                <label>
+                  Distance
+                  <input id="distance" type="number" min="1" max="120" value="18" />
+                </label>
+              </div>
+              <label class="checkbox-line">
+                <input id="priority" type="checkbox" />
+                Priority pickup
+              </label>
+              <button type="submit">Calculate fare</button>
+            </form>
+
+            <div class="quote-result" aria-live="polite">
+              <span>Estimated fare</span>
+              <strong id="fare">Rs 292</strong>
+              <small id="eta">Pickup in 21 mins</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="metrics" aria-label="Service highlights">
+          <article>
+            <strong>48k+</strong>
+            <span>monthly trips</span>
+          </article>
+          <article>
+            <strong>96%</strong>
+            <span>on-time dispatch</span>
+          </article>
+          <article>
+            <strong>12</strong>
+            <span>city zones</span>
+          </article>
+        </section>
+
+        <section class="fleet-section" id="fleet">
+          <div class="section-heading">
+            <p class="eyebrow">Fleet options</p>
+            <h2>Choose the right ride for every load.</h2>
+          </div>
+          <div class="fleet-grid">
+            <article class="fleet-card selected" data-rate="12">
+              <span class="vehicle-icon">B</span>
+              <h3>Bike parcel</h3>
+              <p>Documents, food packets, small ecommerce orders.</p>
+              <strong>up to 15 kg</strong>
+            </article>
+            <article class="fleet-card" data-rate="16">
+              <span class="vehicle-icon">S</span>
+              <h3>Scooter courier</h3>
+              <p>Fragile parcels, pharmacy bags, multiple packets.</p>
+              <strong>up to 35 kg</strong>
+            </article>
+            <article class="fleet-card" data-rate="26">
+              <span class="vehicle-icon">M</span>
+              <h3>Mini truck</h3>
+              <p>Store inventory, furniture, appliances, event supplies.</p>
+              <strong>up to 750 kg</strong>
+            </article>
+            <article class="fleet-card" data-rate="34">
+              <span class="vehicle-icon">T</span>
+              <h3>Tempo</h3>
+              <p>Bulk delivery, warehouse movement, B2B dispatch.</p>
+              <strong>up to 1200 kg</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="ops-section" id="tracking">
+          <div class="tracker">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Track shipment</p>
+                <h2>RX-48291</h2>
+              </div>
+              <span class="status-pill moving">In transit</span>
+            </div>
+            <ol class="timeline">
+              <li class="done">
+                <span></span>
+                <div>
+                  <strong>Order accepted</strong>
+                  <small>Driver assigned near pickup hub</small>
+                </div>
+              </li>
+              <li class="done">
+                <span></span>
+                <div>
+                  <strong>Picked up</strong>
+                  <small>Package scanned at Karol Bagh</small>
+                </div>
+              </li>
+              <li class="active">
+                <span></span>
+                <div>
+                  <strong>On the way</strong>
+                  <small>18 mins to destination</small>
+                </div>
+              </li>
+              <li>
+                <span></span>
+                <div>
+                  <strong>Delivered</strong>
+                  <small>OTP confirmation pending</small>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="business-card" id="business">
+            <p class="eyebrow">For businesses</p>
+            <h2>Daily dispatch dashboard for stores and sellers.</h2>
+            <p>
+              Upload orders, assign routes, monitor driver status, and settle
+              invoices from a single operations view.
+            </p>
+            <div class="business-list">
+              <span>COD support</span>
+              <span>Bulk order upload</span>
+              <span>API ready</span>
+              <span>Proof of delivery</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
